@@ -1,0 +1,25 @@
+{
+  "name": "taproot",
+  "displayName": "Taproot",
+  "version": "1.0.0",
+  "description": "Search tech jobs from company career boards, find remote roles with visa sponsorship, tailor a CV and track applications in Claude.",
+  "author": {
+    "name": "Taproot",
+    "url": "https://taproothq.work"
+  },
+  "homepage": "https://taproothq.work/mcp",
+  "repository": "https://github.com/liuyingbin1922/taproothq-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "jobs",
+    "remote-work",
+    "tech-careers",
+    "visa-sponsorship",
+    "cv"
+  ],
+  "icon": "./icon.png",
+  "documentationUrl": "https://taproothq.work/mcp",
+  "supportUrl": "https://taproothq.work/support",
+  "privacyPolicyUrl": "https://taproothq.work/privacy",
+  "termsOfServiceUrl": "https://taproothq.work/terms"
+}

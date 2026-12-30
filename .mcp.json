@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "taproot": {
+      "type": "http",
+      "url": "https://taproothq.work/api/v1/mcp"
+    }
+  }
+}
